@@ -14,6 +14,7 @@ import Dashboard from './pages/Dashboard'
 import SectionPage from './pages/SectionPage'
 import AuthPage from './pages/AuthPage'
 import Profile from './pages/Profile'
+import Explore from './pages/Explore'
 import {
   ProtectedRoute,
   PublicOnlyRoute,
@@ -52,15 +53,7 @@ function App() {
           <Route element={<AppLayout />}>
             <Route path="/" element={<Dashboard />} />
             <Route path="/profile" element={<Profile />} />
-            <Route
-              path="/explore"
-              element={
-                <SectionPage
-                  title="Explore Books"
-                  description="Discover books, authors and new reading experiences."
-                />
-              }
-            />
+            <Route path="/explore" element={<Explore />} />
 
             <Route
               path="/bookshelf"
